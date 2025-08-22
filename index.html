@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap-Exam2</title>
+    <!---------------------------- link font-family ---------------------------->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <!---------------------------- link font-Awesome ---------------------------->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!---------------------------- link Bootstrap-css ---------------------------->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!---------------------------- link css ---------------------------->
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <!---------------------------- navpar ---------------------------->
+<nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+    <div class="container">
+        <a class="navbar-brand fs-2" href="#">bezel</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse  navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="#team">Team</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="#services">Services</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="#work">Works</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="#pricing">Pricing</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+            </li>
+        </ul>
+        <div class="nav-icons center-content ">
+        <i class="fa-brands fa-facebook-f fa-sm"></i>
+        <i class="fa-brands fa-twitter fa-sm"></i>
+        <i class="fa-brands fa-instagram fa-sm"></i>
+        </div>
+        </div>
+    </div>
+</nav>
+    <!---------------------------- //navpar// ---------------------------->
+        <!---------------------------- header ---------------------------->
+  <header class="home " id="home">
+    <div class="home-container ">
+      <div id="carouselExampleCaptions" class="carousel slide bg-secondary" data-bs-ride="carousel" data-bs-interval="3000">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="home-img">
+              <img src="img/bg-image-28.jpg" class="d-block w-100" alt="image-28">
+            </div>
+            <div class="carousel-caption center-content d-block w-75">
+              <h1 class="text-capitalize">get awesome.</h1>
+              <h4>We are an innovative company making digital stuff.</h4>
+              <div class="home-btn mt-3">
+                <a href="#" class="btn btn-primary me-2">Read More</a>
+                <a href="#" class="btn btn-outline-light">Contact</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="home-img">
+              <img src="img/bg-image-29.jpg" class="d-block w-100" alt="image-29">
+            </div>
+            <div class="carousel-caption center-content d-block w-75">
+              <h1 class="text-capitalize">create with bezel.</h1>
+              <h4>we help ambitious companies create new value.</h4>
+              <div class="home-btn mt-3">
+                <a href="#" class="btn btn-primary me-2">Read More</a>
+                <a href="#" class="btn btn-outline-light">Contact</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="custom-controls">
+          <button class="carousel-control-prev custom-arrow carousel-left" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+            <span class="arrow">&larr;</span>
+          </button>
+
+          <button class="carousel-control-next custom-arrow carousel-right" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+            <span class="arrow">&rarr;</span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </header>
+    <!---------------------------- //header// ---------------------------->
+    <!---------------------------- about ---------------------------->
+    <section class="about py-5" id="about">
+        <div class="container py-5 text-center">
+           <div class="row">
+                <div class="inner col-12">
+            <h6 class="py-3 fw-500 text-uppercase">Who We Are</h6>
+            <p class="fw-300 py-0 about-text">We are an innovative company. We develop and design <span class="typed-text second-color"></span>for</p>
+            <p class="fw-300 about-text">costumers around the world. Our clients are some of the most forward-looking companies in the world.</p>
+            <div class="about-button py-3">
+                <button type="button" class="btn rounded-0 px-4 py-0 text-uppercase">read more</button>
+            </div>
+          </div>
+        </div>  
+      </div>
+
+        
+    </section>
+    <!---------------------------- //about// ---------------------------->
+    <!---------------------------- team ---------------------------->
+    <section class="team py-5" id="team">
+        <div class="container py-5 ">
+            <div class="title text-center py-5">
+                <h2 class="fw-700">Creative Team</h2>
+                <h4 class="">We are digital thinkers</h4>
+            </div>
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="inner ">
+                        <div class="team-card" >
+                            <div class="about-img w-100 position-relative overflow-hidden">
+                                <img src="img/team-1.jpg" class="card-img-top d-block w-100 " alt="team1">
+                                <div class="team-layer flex-column  start-content py-3 px-2 position-absolute ">
+                                    <div class="team-icons center-content ">
+                                        <i class="fa-brands fa-facebook-f fa-sm"></i>
+                                        <i class="fa-brands fa-twitter fa-sm"></i>
+                                        <i class="fa-brands fa-linkedin fa-sm"></i>
+                                    </div>                      
+                                    <div class="team-text py-3 px-2">
+                                        <h4 class="py-3">Luke Cage</h4>
+                                        <span class="py-0">Founder & CEO</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                
+                 <div class="col-12 col-md-6 col-lg-3">
+                    <div class="inner ">
+                        <div class="team-card" >
+                            <div class="about-img w-100 position-relative overflow-hidden">
+                                <img src="img/team-2.jpg" class="card-img-top d-block w-100 " alt="team2">
+                                <div class="team-layer flex-column  start-content py-3 px-2 position-absolute ">
+                                    <div class="team-icons center-content ">
+                                        <i class="fa-brands fa-facebook-f fa-sm"></i>
+                                        <i class="fa-brands fa-twitter fa-sm"></i>
+                                        <i class="fa-brands fa-linkedin fa-sm"></i>
+                                    </div>                      
+                                    <div class="team-text py-3 px-2">
+                                        <h4 class="py-3">Luke Cage</h4>
+                                        <span class="py-0">Founder & CEO</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                 <div class="col-12 col-md-6 col-lg-3">
+                    <div class="inner ">
+                        <div class="team-card" >
+                            <div class="about-img w-100 position-relative overflow-hidden">
+                                <img src="img/team-3.jpg" class="card-img-top d-block w-100 " alt="team3">
+                                <div class="team-layer flex-column  start-content py-3 px-2 position-absolute ">
+                                    <div class="team-icons center-content ">
+                                        <i class="fa-brands fa-facebook-f fa-sm"></i>
+                                        <i class="fa-brands fa-twitter fa-sm"></i>
+                                        <i class="fa-brands fa-linkedin fa-sm"></i>
+                                    </div>                      
+                                    <div class="team-text py-3 px-2">
+                                        <h4 class="py-3">Luke Cage</h4>
+                                        <span class="py-0">Founder & CEO</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                 <div class="col-12 col-md-6 col-lg-3">
+                    <div class="inner ">
+                        <div class="team-card" >
+                            <div class="about-img w-100 position-relative overflow-hidden">
+                                <img src="img/team-4.jpg" class="card-img-top d-block w-100 " alt="team4">
+                                <div class="team-layer flex-column  start-content py-3 px-2 position-absolute ">
+                                    <div class="team-icons center-content ">
+                                        <i class="fa-brands fa-facebook-f fa-sm"></i>
+                                        <i class="fa-brands fa-twitter fa-sm"></i>
+                                        <i class="fa-brands fa-linkedin fa-sm"></i>
+                                    </div>                      
+                                    <div class="team-text py-3 px-2">
+                                        <h4 class="py-3">Luke Cage</h4>
+                                        <span class="py-0">Founder & CEO</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>       
+        </div>
+    </section>
+    <!---------------------------- //team// ---------------------------->
+   <!---------------------------- services ---------------------------->
+<section class="services py-5" id="services">
+  <div class="container py-5">
+    <div class="row text-center py-5">
+      <div class="col-12 col-md-6 col-lg-2">
+        <h4 class="fw-600 ">Stunning Design</h4>
+      </div>
+      <div class="col-12 col-md-6 col-lg-2">
+        <h4 class="fw-600 ">Time Saver</h4>
+      </div>
+      <div class="col-12 col-md-6 col-lg-2">
+        <h4 class="fw-600 ">Clean Code</h4>
+      </div>
+      <div class="col-12 col-md-6 col-lg-2">
+        <h4 class="fw-600 ">Customizable</h4>
+      </div>
+      <div class="col-12 col-md-6 col-lg-2">
+        <h4 class="fw-600 ">Perfect Layout</h4>
+      </div>
+      <div class="col-12 col-md-6 col-lg-2">
+        <h4 class="fw-600 ">Retina Ready</h4>
+      </div>
+    </div>
+    <div class="row ">
+      <div class="col-12 col-md-6 col-lg-4 ">
+        <h2 class="services-span position-relative fw-700 py-3">What We Do.</h2>
+        <p class="services-p">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+          Aliquam ipsam ullam incidunt itaque nemo omnis temporibus totam 
+          quibusdam repellat vero, recusandae excepturi dignissimos velit et 
+          alias amet, quia facilis perferendis.
+        </p>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4 py-5">
+            <ul class="list-unstyled-services list-unstyled text-center">
+              <li class="py-2 "><i class="fa-regular fa-circle-check fa-sm"></i> Research</li>
+              <li class="py-2"><i class="fa-regular fa-circle-check fa-sm"></i> Opportunity Analysis</li>
+              <li class="py-2"><i class="fa-regular fa-circle-check fa-sm"></i> Consulting</li>
+              <li class="py-2"><i class="fa-regular fa-circle-check fa-sm"></i> Brand Planning</li>
+              <li class="py-2"><i class="fa-regular fa-circle-check fa-sm"></i> Customer Support</li>
+            </ul>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 py-5">
+            <ul class="list-unstyled-services list-unstyled text-end">
+              <li class="py-2"><i class="fa-regular fa-circle-check fa-sm"></i> Logo & Branding</li>
+              <li class="py-2"><i class="fa-regular fa-circle-check fa-sm"></i> Style guides</li>
+              <li class="py-2"><i class="fa-regular fa-circle-check fa-sm"></i> Motion graphics</li>
+              <li class="py-2"><i class="fa-regular fa-circle-check fa-sm"></i> UX/UI design</li>
+              <li class="py-2"><i class="fa-regular fa-circle-check fa-sm"></i> Social media design</li>
+            </ul>
+          </div> 
+    </div>
+  </div>
+</section>
+<!---------------------------- //services// ---------------------------->
+<!---------------------------- pricing ---------------------------->
+<section class="pricing py-5" id="pricing">
+  <div class="container py-5">
+    <div class="title text-center py-5">
+      <h2 class="fw-bold">Cheap Prices</h2>
+      <h4 class="text-muted">We provide the best quality.</h4>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="pricing-card p-4 h-100">
+          <h4 class=" mb-3">Starter</h4>
+          <div class="price mb-3 text-start"><span class="amount"><h2>9</h2></span></div>
+          <ul class="list-unstyled mb-3 text-muted text-start">
+            <li>Unlimited Connections</li>
+            <li>24/7 Support</li>
+            <li>Full SSL Protection</li>
+            <li>Unlimited Channels</li>
+          </ul>
+          <a href="#" class="btn btn-info text-white fw-bold px-3 py-1">Sign Up</a>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="pricing-card p-4 h-100">
+          <h4 class=" mb-3">Silver</h4>
+          <div class="price mb-3 text-start"><span class="amount"><h2>19</h2></span></div>
+          <ul class="list-unstyled mb-3 text-muted text-start">
+            <li>Unlimited Connections</li>
+            <li>24/7 Support</li>
+            <li>Full SSL Protection</li>
+            <li>Unlimited Channels</li>
+          </ul>
+          <a href="#" class="btn btn-info text-white fw-bold px-3 py-1">Sign Up</a>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="pricing-card gold p-4 h-100 ">
+          <h4 class=" mb-3 px-4 text-uppercase">Gold 
+            <span class="badge-pricing bg-info text-white ms-5 rounded-4">Best Value</span>
+          </h4>
+          <div class="price mb-3 text-start"><span class="amount"><h2 class="second-color">29</h2></span></div>
+          <ul class="list-unstyled mb-3 text-muted text-start">
+            <li>Unlimited Connections</li>
+            <li>24/7 Support</li>
+            <li>Full SSL Protection</li>
+            <li>Unlimited Channels</li>
+          </ul>
+          <a href="#" class="btn btn-info text-white fw-bold px-3 py-1">Sign Up</a>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="pricing-card p-4 h-100">
+          <h4 class=" mb-3">Platinum</h4>
+          <div class="price mb-3 text-start"><span class="amount"><h2>49</h2></span></div>
+          <ul class="list-unstyled mb-3 text-muted text-start">
+            <li>Unlimited Connections</li>
+            <li>24/7 Support</li>
+            <li>Full SSL Protection</li>
+            <li>Unlimited Channels</li>
+          </ul>
+            <a href="#" class="btn btn-info text-white fw-bold px-3 py-1">Sign Up</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!---------------------------- //pricing// ---------------------------->
+<!-- ---------------- work ---------------- -->
+<section class="work py-5" id="work">
+  <div class="container text-center">
+    <h6 class="section-title text-uppercase mb-5">Happy Customers</h6>
+
+    <div id="workCarousel" class="carousel slide">
+      <div class="carousel-inner position-relative overflow: hidden">
+
+        
+        <div class="carousel-item active">
+          <div class="work-card shadow p-4 mx-auto">
+            <div class="work-img ">
+              <img src="img/testimonial-1.jpg" class="rounded-circle mb-3" width="100" height="100" alt="testimonial">
+            </div>
+            <div class="work-text py-5">
+            <h5 class="fw-bold ">Marissa Mayer</h5>
+            <span class="text-muted d-block mb-3 py-2">CEO, Yahoo</span>
+            <p class="text-muted">Quo rem cumque facere modi beatae. Deleniti nisi, repellat quae aspernatur
+              consequatur consequuntur, fugit asperiores delectus beatae. Quae veniam, quidem cupiditate
+              quia? Ut iste deleniti.</p>
+          </div>
+         </div> 
+        </div>
+
+        <div class="carousel-item">
+          <div class="work-card shadow p-4 mx-auto">
+            <div class="work-img">
+              <img src="img/testimonial-2.jpg" class="rounded-circle mb-3" width="90" height="90" alt="testimonia2">
+            </div>
+          <div class="work-text py-5">
+            <h5 class="fw-bold mb-0">Mark Zuckerberg</h5>
+            <span class="text-muted d-block mb-3 text-capitalize py-2">function & ceo,facebook</span>
+            <p class="text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante.</p>
+          </div>
+         </div>
+        </div>
+        
+      </div>
+      <div class="carousel-indicators position-static mt-3">
+        <button type="button" data-bs-target="#workCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#workCarousel" data-bs-slide-to="1"></button>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#workCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#workCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ---------------- //work// ---------------- -->
+<!---------------------------- contact ---------------------------->
+<section class="contact py-5" id="contact">
+  <div class="container py-5">
+    <div class="row">
+      <div class="col-12 col-lg-6">
+        <div class="map-container w-100 h-100">
+          <iframe class="w-100 h-100"src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d106456.35619929656!2d36.36529758049304!3d33.50759136630692!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1518e6dc413cc6a7%3A0x6b9f66ebd1e394f2!2z2K_Zhdi02YLYjCDYs9mI2LHZitin!5e0!3m2!1sar!2sro!4v1753731071382!5m2!1sar!2sro"
+            width="100%" 
+            height="100%" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+      <div class="col-12 col-lg-6">
+        <div class="inner ps-lg-5">
+          <div class="contact-title position-relative py-5 text-start">
+            <h2 class="fw-bold ">Get In Touch</h2>
+            <h4 class="text-muted">Let's work together.</h4>
+          </div>
+          <div class="mb-3">
+            <label class="form-label fw-500">Your Name</label>
+            <input type="text" class="form-control " placeholder="">
+          </div>
+          <div class="mb-3">
+            <label class="form-label fw-500">Your Email</label>
+            <input type="email" class="form-control " placeholder="">
+          </div>
+          <div class="mb-3">
+            <label class="form-label fw-500">Phone Number</label>
+            <input type="tel" class="form-control " placeholder="">
+          </div>
+
+          <div class="mb-4">
+            <label class="form-label fw-500">Your Message</label>
+            <textarea class="form-control " style="height: 120px;"></textarea>
+          </div>
+
+          <button class="btn btn-info text-white fw-bold px-4 py-2 rounded-1">Send Message</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!---------------------------- //contact// ---------------------------->
+
+
+
+
+
+    <!---------------------------- link Bootstrap-js ---------------------------->
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
